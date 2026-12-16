@@ -1,0 +1,19 @@
+[dumpfile] "trace.vcd"
+@28
+tb.clk
+tb.reset
+@22
+tb.dut.pc[7:0]
+tb.dut.ir[15:0]
+@24
+tb.dut.x[7:0]
+tb.dut.a[15:0]
+tb.dut.addr[7:0]
+@28
+tb.dut.write_en
+tb.dut.lt
+tb.halted
+@24
+tb.voltage[7:0]
+@28
+tb.led[4:0]

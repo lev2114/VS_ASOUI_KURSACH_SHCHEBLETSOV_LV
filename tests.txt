@@ -1,0 +1,15 @@
+ASM 5 negative tests + reference PASS
+VCD info: dumpfile trace.vcd opened for output.
+DOT 0 result=35 PASS
+DOT 1 result=0 PASS
+DOT 2 result=62981 PASS
+U= 31 LED=00001
+U= 32 LED=00011
+U= 33 LED=00011
+U= 34 LED=00111
+U= 35 LED=00111
+U= 36 LED=01111
+U= 37 LED=01111
+U= 38 LED=11111
+BATTERY 257 PASS
+tb.v:51: $finish called at 29910000 (1ps)

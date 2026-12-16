@@ -1,0 +1,4 @@
+sim
+monitor
+__pycache__/
+*.vcd
