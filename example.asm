@@ -1,0 +1,9 @@
+; 5 + 7 = 12
+LDI 5
+ST 0
+LDI 9
+ADD 0
+INCX
+ST 10
+ST 255
+HALT
